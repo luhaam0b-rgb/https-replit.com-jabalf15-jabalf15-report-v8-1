@@ -1,0 +1,48 @@
+diff --git a/.local/state/replit/agent/.agent_state_29b27d2e71a68bf0e1b9896e4424d219d5b12321.bin b/.local/state/replit/agent/.agent_state_29b27d2e71a68bf0e1b9896e4424d219d5b12321.bin
+new file mode 100644
+index 0000000..6b5ca5d
+Binary files /dev/null and b/.local/state/replit/agent/.agent_state_29b27d2e71a68bf0e1b9896e4424d219d5b12321.bin differ
+diff --git a/.local/state/replit/agent/.agent_state_fe811e8bde01d51a1570a742465c1a5e46bae30a.bin b/.local/state/replit/agent/.agent_state_fe811e8bde01d51a1570a742465c1a5e46bae30a.bin
+new file mode 100644
+index 0000000..90bc806
+Binary files /dev/null and b/.local/state/replit/agent/.agent_state_fe811e8bde01d51a1570a742465c1a5e46bae30a.bin differ
+diff --git a/.local/state/replit/agent/.agent_state_main.bin b/.local/state/replit/agent/.agent_state_main.bin
+new file mode 100644
+index 0000000..fe619e7
+Binary files /dev/null and b/.local/state/replit/agent/.agent_state_main.bin differ
+diff --git a/.local/state/replit/agent/.latest.json b/.local/state/replit/agent/.latest.json
+new file mode 100644
+index 0000000..6a46732
+--- /dev/null
++++ b/.local/state/replit/agent/.latest.json
+@@ -0,0 +1 @@
++{"latest": "main"}
+\ No newline at end of file
+diff --git a/.local/state/replit/agent/repl_state.bin b/.local/state/replit/agent/repl_state.bin
+new file mode 100644
+index 0000000..a226918
+Binary files /dev/null and b/.local/state/replit/agent/repl_state.bin differ
+diff --git a/.local/state/replit/log-query.db b/.local/state/replit/log-query.db
+new file mode 100644
+index 0000000..159e90a
+Binary files /dev/null and b/.local/state/replit/log-query.db differ
+diff --git a/.local/state/replit/log-query.db-shm b/.local/state/replit/log-query.db-shm
+new file mode 100644
+index 0000000..316527a
+Binary files /dev/null and b/.local/state/replit/log-query.db-shm differ
+diff --git a/.local/state/replit/log-query.db-wal b/.local/state/replit/log-query.db-wal
+new file mode 100644
+index 0000000..bd8a867
+Binary files /dev/null and b/.local/state/replit/log-query.db-wal differ
+diff --git a/.replit b/.replit
+index 5cca7a0..92f21a6 100644
+--- a/.replit
++++ b/.replit
+@@ -7,7 +7,6 @@ channel = "stable-24_05"
+ 
+ [[ports]]
+ localPort = 5000
+-externalPort = 80
+ 
+ [env]
+ PORT = "5000"
